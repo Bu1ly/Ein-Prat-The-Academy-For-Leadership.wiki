@@ -6,7 +6,7 @@
 
 **Table of contents**
 
-* [Our Team]()
+* [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
 * [User Manual]()
 * [Inception]()
 * [SRS Review Summary]()
