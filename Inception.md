@@ -11,8 +11,9 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Initial Planning
 
 1. UML Diagram.
-2. Decide which design models we will use.
-3. Division of labor per person.
+2. Use Case Diagram.
+3. Decide which design models we will use.
+4. Division of labor per person.
 
 ### Risk Management
 
@@ -33,7 +34,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Deployment
 
 Two options:
-1. Azure
+1. Azure.
 2. Paid server with domain.
 
 ### Version Control
