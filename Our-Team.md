@@ -27,7 +27,7 @@ Each one of us comes with his own interests to the project so that every side ca
 ##Our Communication
 
 1. Discuss development at our [gitter channel](https://gitter.im/Bu1ly/classProject)
-2. Setting meetings and "small stuff" talk threw Whatsapp.
+2. Setting meetings and "small stuff" talk thruw Whatsapp.
 3. Meet up in class or at our departments laboratory for setting up ideas and raw work.
 
 Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
