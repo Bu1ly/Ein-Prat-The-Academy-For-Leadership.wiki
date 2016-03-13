@@ -15,11 +15,13 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ### CRC Cards & Class Diagrams
 
-### Behaviour : Sequence and/or State Diagrams  
+### Behaviour : Use/Case Diagram
 
-()
+(http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
 
-### Non-functional Requirements
+### Non-functional Requirements  
+
+non at the moment.
 
 ## Related Documentation
 - [Risk Management](https://github.com/Bu1ly/classProject/wiki/Inception)
