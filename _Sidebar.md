@@ -7,7 +7,7 @@
 **Table of contents**
 
 * [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
-* [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
 * [Inception](https://github.com/Bu1ly/classProject/wiki/Inception)
 * [SRS Review Summary](https://github.com/Bu1ly/classProject/wiki/SRS-Review-Summary)
 * [Software Design Specification]()
+* [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
