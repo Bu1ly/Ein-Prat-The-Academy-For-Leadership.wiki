@@ -3,15 +3,11 @@
 ### Process
 We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
 
-### Initial Feature List  
-
-1.Web application which will give all the answers needed.
-
-2. A Database which will save all the data needed for the client side as well as server side.  
- 
+### Initial Feature List
+1.Web application which will give all the answers needed.  
+2. A Database which will save all the data needed for the client side as well as server side.
 
 ### Initial Planning
-
 1. UML Diagram.
 2. Use Case Diagram.
 3. Decide which design models we will use.
