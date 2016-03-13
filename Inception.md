@@ -34,7 +34,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Deployment
 
 Two options:
-1. Azure.
+1. Azure.  
+
 2. Paid server with domain.
 
 ### Version Control
