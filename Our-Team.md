@@ -10,7 +10,7 @@
 <a href="https://github.com/OriHalyo">
 <img src="https://scontent.fhfa2-1.fna.fbcdn.net/hphotos-xpa1/t31.0-8/12487167_10208213019863629_5532002316609026226_o.jpg" alt="Ori Halyo" width="100" height="100">
 <a href="https://github.com/Bu1ly">
-<img src="https://avatars3.githubusercontent.com/u/17544383?v=3&s=460" alt="Danny Volpov" width="100" height="100"><sup>1</sup>
+<img src="https://avatars3.githubusercontent.com/u/17544383?v=3&s=460" alt="Danny Volpov" width="100" height="100">
 
 ## Team Diversity
 We are a class group of 5 men who come from different background. 
