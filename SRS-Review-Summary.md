@@ -1,5 +1,3 @@
-## Software requirements specification  
-
 
 ### Ein Prat - The Academy For Leadership
 
