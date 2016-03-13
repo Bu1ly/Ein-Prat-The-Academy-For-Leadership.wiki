@@ -6,6 +6,7 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 ### Initial Feature List  
 
 1.Web application which will give all the answers needed.
+
 2. A Database which will save all the data needed for the client side as well as server side.  
  
 
