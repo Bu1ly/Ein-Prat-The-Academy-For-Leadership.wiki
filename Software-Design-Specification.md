@@ -9,7 +9,7 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ## UML Diagrams
 
-()
+![logo]()
 
 ### Deployment Diagrams
 
@@ -17,7 +17,7 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ### Behaviour : Use/Case Diagram
 
-(http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
+![logo](http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
 
 ### Non-functional Requirements  
 
