@@ -1,5 +1,3 @@
-# SRS - Software Requirements Specification
-
 ### SRS Document: 
 [link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
 
