@@ -1,7 +1,7 @@
 ### Software requirements specification  
 
 
-## Project name : Ein Prat - The Academy For Leadership
+## Ein Prat - The Academy For Leadership
 
 * Problems that came up with the SRS itself :
 
