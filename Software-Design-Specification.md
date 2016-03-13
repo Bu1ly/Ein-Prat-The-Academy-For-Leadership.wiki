@@ -1,5 +1,3 @@
-# SDS - Software Design Specification
-
 ## Document Goal
 This document's goal is try to describe the project architecture and the coding conventions to every person who is interested.
 
