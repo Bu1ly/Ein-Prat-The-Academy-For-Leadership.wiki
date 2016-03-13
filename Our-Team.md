@@ -2,7 +2,7 @@
 
 ### Members:
 
-* Assaf asal 
+* Assaf assal 
 
 * Net4nel Amiel
 
