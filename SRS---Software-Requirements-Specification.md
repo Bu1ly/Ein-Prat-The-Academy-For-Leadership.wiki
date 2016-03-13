@@ -1,5 +1,5 @@
 ### SRS Document: 
-[link](https://docs.google.com/presentation/d/1iAixcF9R-3Ua6bXK61cdIVnS3pay25O-jXehXIKaKac/edit#slide=id.p3)
+[link](https://docs.google.com/presentation/d/1iAixcF9R-3Ua6bXK61cdIVnS3pay25O-jXehXIKaKac/edit?usp=sharing)
 
 ### Prototype & Risk Status 
 
