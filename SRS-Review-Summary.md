@@ -13,4 +13,4 @@ Tasks following the SRS review
 
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
-| 1 |   Set up an appointment to figure out more specifications   |   assaf      |    -    |
+| 1 |   Set up an appointment to figure out more specifications   |   assaf      |thu 13:30 17.3  |
