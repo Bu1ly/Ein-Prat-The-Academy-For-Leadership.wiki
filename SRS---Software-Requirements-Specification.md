@@ -3,7 +3,6 @@
 
 [Client Requirements](https://www.dropbox.com/home?preview=%D7%9E%D7%A1%D7%9E%D7%9A+%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA.docx)
 
-### Prototype & Risk Status 
 
 ## Introduction
 ### Goal
@@ -46,7 +45,7 @@ The application will design in Social Network module.
 The rest of the document contains:
 
 * Use-Case diagrams
-* User Stories
+
 *  Other / Non-functioanl Requirements
 
 
@@ -64,12 +63,12 @@ The rest of the document contains:
 
 ## Other / Non-functioanl Requirements
 
-Hardware Requirements
-* Device with web accessibility.
 
 ### Environmental Requirements
+* None at the moment.
 
 ### Hardware Requirements
+* Device with web accessibility.
 
 ### Additional Requirements
 * User friendly intrface.
@@ -81,6 +80,6 @@ Hardware Requirements
 
 ## User Interface Prototype
 
-The initial interface is based on a custom built html css javascript.
+The initial interface is based on a custom built html, css and javascript.
 
 ## [[SRS-Review-Summary]]
