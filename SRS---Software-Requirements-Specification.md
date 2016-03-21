@@ -1,7 +1,7 @@
 
 ### SRS Document: 
 
-[Client Requirements](https://drive.google.com/drive/folders/0B4vpisbK8R6dX095ekVLaHVUbXc)
+[Client Requirements](https://drive.google.com/file/d/0B4vpisbK8R6dVlBpR2E4MW5vQjA/view)
 
 
 ## Introduction
