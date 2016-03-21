@@ -17,7 +17,7 @@ The application will design in Social Network module.
 
 *  Sync with Facebook
 *  User verification
-*  User Regstration
+*  User Registration
 * Senior Details System
 
 
@@ -58,9 +58,9 @@ The rest of the document contains:
 
 |   | Term| Interests| 
 |---|------|----------|
-| 1 | Senior| System sing up, sing in, post massege, attending to events.|
-| 2 |Joniur | System sing up, sing in, post massege, attending to events, seraching for seniors.|
-| 3 | Coordinator | creating events, posting masseges, sing in, sign up. |
+| 1 | Senior| System sign up, sign in, post messages, attending to events.|
+| 2 |Joniur | System sign up, sign in, post messages, attending to events, searching for seniors.|
+| 3 | Coordinator | creating events, posting messages, sing in, sign up. |
 
 ### Main Use-case Diagram
 ![UseCase](http://s24.postimg.org/wt65neaid/prat.jpg)
@@ -68,8 +68,9 @@ The rest of the document contains:
 ## User Stories
 |   | User Story| Short Description| 
 |---|------|----------|
-| 1 | Senior/Joniur log in| Log in to the system to use it func, attending to events, searching for senior.|
-| 2 |Create new events| Log in as Coordinator allow to create new event.|
+| 1 | Juniur| Log in to the web app, looking for upcoming events, look up for a senior for help.|
+| 2 |Coordinator| Log in as Coordinator and create a new event.|
+| 3 | Senior | Log in to the web app, look for upcoming events and register his special atts.|
 
 
 ## Other / Non-functioanl Requirements
@@ -84,10 +85,10 @@ The rest of the document contains:
 ### Additional Requirements
 * User friendly intrface.
 * Social Networking like web.
-* Seraching tool.
-* Facebook sync.
-* Event creating/Atending system.
-* Masseges system.
+* Searching tool.
+* Facebook sync/log in.
+* Event creating/Attending system.
+* Messages system.
 
 ## User Interface Prototype
 
