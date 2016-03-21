@@ -3,11 +3,7 @@
 
 * [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
 * [Inception](https://github.com/Bu1ly/classProject/wiki/Inception)
-* [SRS - Software Requirments Specification](https://github.com/Bu1ly/classProject/wiki/SRS---Software-Requirements-Specification)
-* [SRS Review Summary](https://github.com/Bu1ly/classProject/wiki/SRS-Review-Summary)
-* [Software Design Specification](https://github.com/Bu1ly/classProject/wiki/Software-Design-Specification)
-* [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
-
+* [SRS](https://github.com/Bu1ly/classProject/wiki/SRS---Software-Requirements-
 
 
 ### SRS Document: 
@@ -64,21 +60,32 @@ The rest of the document contains:
 # Use Cases
 
 
+***
+
 
 ### Main Use-case Diagram
-
-
+![UseCase](https://www.dropbox.com/s/10oy3giyz3546ly/prat.jpg?dl=0)
 
 ### UC1
-
-
 
 ## User Stories
 
 ## Other / Non-functioanl Requirements
+
+Hardware Requirements
+* Device with web accessibility.
+
 ### Environmental Requirements
+
 ### Hardware Requirements
+
 ### Additional Requirements
+* User friendly intrface.
+* Social Networking like web.
+* Seraching tool.
+* Facebook sync.
+* Event creating/Atending system.
+* Masseges system.
 
 ## User Interface Prototype
 
