@@ -34,11 +34,13 @@ The application will design in Social Network module.
 
 ### Glossary
 
-**Senior** - Person who graduate the preparatory program.
+|   | Term| Description| 
+|---|------|----------|
+| 1 | Senior| Person who graduate the preparatory program.|
+| 2 |Joniur | Person who is now in the preparatory program.|
+| 3 | Coordinator | Person frow the crew of the organiztaion. |
 
-**Joniur** - Person who is now in the preparatory program.
 
-**Coordinator** - Person frow the crew of the organiztaion.
 
 ### Overview
 
@@ -52,14 +54,23 @@ The rest of the document contains:
 
 # Use Cases
 
+### Actor and Stakeholder Table
 
-***
-
+|   | Term| Interests| 
+|---|------|----------|
+| 1 | Senior| System sing up, sing in, post massege, attending to events.|
+| 2 |Joniur | System sing up, sing in, post massege, attending to events, seraching for seniors.|
+| 3 | Coordinator | creating events, posting masseges, sing in, sign up. |
 
 ### Main Use-case Diagram
 ![UseCase](http://s24.postimg.org/wt65neaid/prat.jpg)
 
 ## User Stories
+|   | User Story| Short Description| 
+|---|------|----------|
+| 1 | Senior/Joniur log in| Log in to the system to use it func, attending to events, searching for senior.|
+| 2 |Create new events| Log in as Coordinator allow to create new event.|
+
 
 ## Other / Non-functioanl Requirements
 
