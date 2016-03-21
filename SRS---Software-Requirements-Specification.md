@@ -3,7 +3,7 @@
 
 * [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
 * [Inception](https://github.com/Bu1ly/classProject/wiki/Inception)
-* [SRS](https://github.com/Bu1ly/classProject/wiki/SRS---Software-Requirements-
+*
 
 
 ### SRS Document: 
