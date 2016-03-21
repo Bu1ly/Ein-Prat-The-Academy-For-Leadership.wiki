@@ -1,13 +1,9 @@
 
-**Table of contents**
-
-* [Our Team](https://github.com/Bu1ly/classProject/wiki/Our-Team)
-* [Inception](https://github.com/Bu1ly/classProject/wiki/Inception)
-*
-
-
 ### SRS Document: 
-[Clent Requirements](https://www.dropbox.com/s/j96b0jg82fa3tqx/%D7%9E%D7%A1%D7%9E%D7%9A%20%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA.docx?dl=0)
+
+[Clent Requirements]
+
+(https://www.dropbox.com/s/j96b0jg82fa3tqx/%D7%9E%D7%A1%D7%9E%D7%9A%20%D7%93%D7%A8%D7%99%D7%A9%D7%95%D7%AA.docx?dl=0)
 
 ### Prototype & Risk Status 
 
@@ -64,9 +60,7 @@ The rest of the document contains:
 
 
 ### Main Use-case Diagram
-![UseCase](https://www.dropbox.com/s/10oy3giyz3546ly/prat.jpg?dl=0)
-
-### UC1
+![UseCase](http://s24.postimg.org/wt65neaid/prat.jpg)
 
 ## User Stories
 
@@ -89,6 +83,6 @@ Hardware Requirements
 
 ## User Interface Prototype
 
-## Requirements Table (optional)
+The initial interface is based on a custom built html css javascript.
 
 ## [[SRS-Review-Summary]]
