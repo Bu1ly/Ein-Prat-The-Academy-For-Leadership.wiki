@@ -60,7 +60,7 @@ The rest of the document contains:
 |---|------|----------|
 | 1 | Senior| System sign up, sign in, post messages, attending to events.|
 | 2 |Joniur | System sign up, sign in, post messages, attending to events, searching for seniors.|
-| 3 | Coordinator | creating events, posting messages, sing in, sign up. |
+| 3 | Coordinator | creating events, posting messages, sign in, sign up. |
 
 ### Main Use-case Diagram
 ![UseCase](http://s24.postimg.org/wt65neaid/prat.jpg)
