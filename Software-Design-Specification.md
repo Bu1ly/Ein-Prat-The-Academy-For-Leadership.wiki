@@ -26,19 +26,19 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ## Sign Up
 
-(sign up)[https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/sign%20up%20seq%20D.jpg?raw=true]
+![sign up](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/sign%20up%20seq%20D.jpg?raw=true)
 
 ## Sign in
 
-(sign in)[https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/Sequence%20D-%20login.jpg?raw=true]
+![sign in](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/Sequence%20D-%20login.jpg?raw=true)
 
 ## Create event
 
-(create an event)[https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/createEvent%20seq%20D.jpg?raw=true]
+![create an event](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/createEvent%20seq%20D.jpg?raw=true)
 
 ##Senior search
 
-(senior search)[https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/senior%20search%20seq%20D.jpg?raw=true]
+![senior search](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/senior%20search%20seq%20D.jpg?raw=true)
 
 ### Deployment Diagrams
 
