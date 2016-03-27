@@ -23,6 +23,8 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 | 4 | Religion | Low |3| Religeous members will find the right time to make thier work |
 | 5 | Suitability|Medium|3| Work with paltform that allow suitability for diffrent divces|
 |6 | Customer's Changing Demands| 1| 3| Working along side with the customer's delegate and presenting him the web|
+| 7| Too much work for too short time| 4| 5| Prioritization with the customer for each part of the project|
+
 
 
 ## Development
