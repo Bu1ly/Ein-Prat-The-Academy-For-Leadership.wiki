@@ -42,6 +42,8 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ### Deployment Diagrams
 ![sign in](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/Deployment%20Diagram.jpg?raw=true)
+##### . Web Application  - The site itself which the Client will be able to interact. Including all the logic and GUI.
+##### . Server - The DataBase server from an external site.
 
 ### CRC Cards & Class Diagrams
 
