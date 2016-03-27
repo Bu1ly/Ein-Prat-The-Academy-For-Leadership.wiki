@@ -4,16 +4,16 @@ This document's goal is try to describe the project architecture and the coding 
 ### Main Product Features
 
 |   | Main Ability| Description| Risk |  
-|---|------|----------|  
-| 1 | Admin signs up| Admin sign up to manage the web app | High|  
-| 2 |Senior and junior sign up| Users sign up to use the web app | High|  
+|---|-------------|------------|------|  
+| 1 | Admin signs up | Admin sign up to manage the web app | High |  
+| 2 | Senior and junior sign up | Users sign up to use the web app | High |  
 | 3 | Admin sign in | Admin will be able to control the data provided |High |  
-|4  | Senior and junior sign in|Students and seniors use the web app functionality| High |  
-|5  |Admin post a new event | Admin can post upcoming events| Low |  
-| 6 | Junior and senior tick option to "attend" an event |Use "attending0 option"| Mid |  
-| 7 | Junior searches for seniors by category |juniors can look up for people by cat. like "serving in the army" | Mid |  
+| 4 | Senior and junior sign in| Students and seniors use the web app functionality | High |  
+| 5 | Admin post a new event | Admin can post upcoming events| Low |  
+| 6 | Junior and senior tick option to "attend" an event | Use "attending" option | Mid |  
+| 7 | Junior searches for seniors by category | juniors can look up for people by cat. like "serving in the army" | Mid |  
 | 8 | Facebook Login | Login threw  FaceBook |Low |  
-| 9 | Database accessibility |Use database | High |  
+| 9 | Database accessibility | Use database | High |  
 | 10| Security | Access of unwanted officials | High |  
 
 
