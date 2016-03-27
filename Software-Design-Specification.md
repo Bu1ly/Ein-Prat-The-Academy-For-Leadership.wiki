@@ -53,7 +53,11 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ### Non-functional Requirements  
 
-Keep it simple and user friendly.
+* Keep it simple and user friendly.
+* User private attributes will be protected by login pass.
+* Single instance of database, we decided to use Singlton design pattern.
+* Two types of users - we chose "Chain of resp." design pattern for faster and easier creation of objects.
+
 
 ## Related Documentation
 - [Risk Management](https://github.com/Bu1ly/classProject/wiki/Inception)
