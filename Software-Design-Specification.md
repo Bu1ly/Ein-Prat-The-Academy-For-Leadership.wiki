@@ -56,6 +56,9 @@ The DataBase server from an external site.
 
 ![logo](http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
 
+### Persistence
+
+
 ### Non-functional Requirements  
 
 * Keep it simple and user friendly.
