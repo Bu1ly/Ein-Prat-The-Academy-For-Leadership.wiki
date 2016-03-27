@@ -57,6 +57,8 @@ The DataBase server from an external site.
 ![logo](http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
 
 ### Persistence
+The website will build on WordPress platform, therefor it's DataBase.
+Each page, profile and any kind of data will be saved on our DataBase.
 
 
 ### Non-functional Requirements  
