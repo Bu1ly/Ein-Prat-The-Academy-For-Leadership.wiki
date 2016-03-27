@@ -63,7 +63,7 @@ The rest of the document contains:
 | 3 | Coordinator | creating events, posting messages, sign in, sign up. |
 
 ### Main Use-case Diagram
-![UseCase](http://s24.postimg.org/wt65neaid/prat.jpg)
+![UseCase](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Use%20Case.jpg?raw=true)
 
 ## User Stories
 |   | User Story| Short Description| 
