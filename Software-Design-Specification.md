@@ -44,6 +44,9 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ### CRC Cards & Class Diagrams
 
+![sign in](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/Class%20Diagrams.jpg?raw=true)
+
+
 ### Behaviour : Use/Case Diagram
 
 ![logo](http://www.uml-diagrams.org/examples/website-admin-top-use-case-diagram.png)
