@@ -41,6 +41,7 @@ Our main Product feature is to create a platform which will manage all the senio
 ![senior search](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/senior%20search%20seq%20D.jpg?raw=true)
 
 ### Deployment Diagrams
+![sign in](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/seqDiags/Deployment%20Diagram.jpg?raw=true)
 
 ### CRC Cards & Class Diagrams
 
