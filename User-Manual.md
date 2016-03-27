@@ -8,7 +8,7 @@
 ## Management Options
 
 #### Manage Preparatory Admins
-#### Manage Preparatory Users(graduates)
+#### Manage Preparatory Users(seniors)
 
 ## Troubleshooting
 
