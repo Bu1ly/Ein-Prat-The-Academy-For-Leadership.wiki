@@ -7,9 +7,10 @@
 
 ## Management Options
 
-### Manage Company Admins
-### Manage Company Users(graduates)
+### Manage Preparatory Admins
+### Manage Preparatory Users(graduates)
 
-## Rate the app
+## Troubleshooting
 
-### Report a bug
+#### Contact Manager
+
