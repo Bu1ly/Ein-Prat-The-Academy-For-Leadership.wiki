@@ -15,12 +15,15 @@ We use a hybrid of waterfall and Scrum processes, but this is only because the c
 
 ### Risk Management
 
-|   | Risk | Severity | Response |
-|---|------|----------|----------|
-| 1 | Competitors | High | Work first on new feature |
-| 2 | New Technology | Medium | Take an online Mean course<br/> Build Prototype |
-| 3 | New Team | Low | Diversity will help us overcome problems |
-| 4 | Religion | Low | Religeous members will find the right time to make thier work |
+|   | Risk | Severity |Probability | Response |
+|---|------|----------|------------|----------|
+| 1 | Competitors | High |1| Work first on new feature |
+| 2 | New Programing Language|5| Medium | Take an online Mean course<br/> Build Prototype |
+| 3 | New Team | Low |1| Diversity will help us overcome problems |
+| 4 | Religion | Low |3| Religeous members will find the right time to make thier work |
+| 5 | Suitability|Medium|3| Work with paltform that allow suitability for diffrent divces|
+|6 | Customer's Changing Demands| 1| 3| Working along side with the customer's delegate and presenting him the web|
+
 
 ## Development
 
