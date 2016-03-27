@@ -14,4 +14,4 @@ Tasks following the SRS review
 | # | Task | Assigned to | Status |
 |---|------|-------------|--------|
 | 1 |   Set up an appointment to figure out more specifications   |   assaf      |thu 13:30 17.3  |
-| 2 | Check which platform will be used for web app | aviv | - |
+| 2 | Check which platform will be used for web app | yuval | - |
