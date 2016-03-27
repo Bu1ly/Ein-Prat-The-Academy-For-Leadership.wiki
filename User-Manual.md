@@ -12,5 +12,6 @@
 
 ## Troubleshooting
 
+### Report a bug
 #### Contact Manager
 
