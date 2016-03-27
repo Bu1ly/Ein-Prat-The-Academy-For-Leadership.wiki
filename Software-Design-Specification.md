@@ -22,6 +22,7 @@ Our main Product feature is to create a platform which will manage all the senio
 
 ## UML Diagrams
 
+### Sequence Diagrams
 ![logo]()
 
 ### Deployment Diagrams
