@@ -54,7 +54,7 @@ The rest of the document contains:
 
 # Use Cases
 
-### Actor and Stakeholder Table
+## Actor and Stakeholder Table
 
 |   | Term| Interests| 
 |---|------|----------|
@@ -62,15 +62,33 @@ The rest of the document contains:
 | 2 |Joniur | System sign up, sign in, post messages, attending to events, searching for seniors.|
 | 3 | Coordinator | creating events, posting messages, sign in, sign up. |
 
-### Main Use-case Diagram
+## Main Use-case Diagram
 ![UseCase](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Use%20Case.jpg?raw=true)
 
 ## User Stories
 |   | User Story| Short Description| 
 |---|------|----------|
-| 1 | Juniur| Log in to the web app, looking for upcoming events, look up for a senior for help.|
+| 1 | Junior| Log in to the web app, looking for upcoming events, look up for a senior for help.|
 | 2 |Coordinator| Log in as Coordinator and create a new event.|
 | 3 | Senior | Log in to the web app, look for upcoming events and register his special atts.|
+
+
+## Main Formal Uses
+
+
+| |scenario 1 - Creating and Editing Profile| 
+|-----------|----------------|
+| Main Actor| Senior, Junior |
+| Goal      | Creating new profile, or editing existent one.  |
+| Level     | System|
+| Intres    | User - updating relevant and creating profile
+|            | Coordinator - gets the most accorate and relevant details about juniur and senior
+|Description | When the user enter to "Ein-Prat"'s site, he can signIn then edit his profile. or SignUp and then create new profile. Also, he can choose to delete the entire profile. | 
+             |
+ 
+
+
+
 
 
 ## Other / Non-functioanl Requirements
