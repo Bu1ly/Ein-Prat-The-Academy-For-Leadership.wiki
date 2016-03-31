@@ -117,7 +117,7 @@ The rest of the document contains:
  
 
 
-| |scenario 2 -Posting Message| 
+| |scenario 3 -Posting Message| 
 |-----------|----------------|
 | Main Actor| Senior, Junior |
 | Goal      |Posting Message on website |
@@ -136,7 +136,25 @@ The rest of the document contains:
 
 
 
-
+| |scenario 4 -Creating Event| 
+|-----------|----------------|
+| Main Actor| Coordinator |
+| Goal      |Creating new event and showing it in the main page |
+| Level     | System, Social Network|
+| Intres    | **USER**- keep updating in upcoming events and date. able to confirm attending to it. **Coordinator**- creating and publishing new event. able to know how many are attending, no needs to call/send message to each user. able to share it by social network.send mail about to event for each user.send reminder about the event.|
+|Description | After the coordinator identify he/she able to create new event, when finish to fill the required fileds (date, hour, location, etc) the cooridnator press "Publish" button, the event now apper in the main page, mail sent to each user about the event, the coordinator is able to share it on facebook | 
+|Triger| The coordinator identify by maill and password, then press the "Create new event" button.|
+|Prerequisite| The coordinator have existent profile.|
+|Success| the coordinator gets "Published!" showing on screen and able to see his event.|
+|Failure| The coordinator was unable to post his message|
+|Success Scenario| 1. The coordinator create an event.
+|| 2.The coordinator press the "Publish" button. 
+||3. The system verified the all requierd filed are filled and intacts.
+|| 4. The coordinator gets "Created!" showing on screen. 
+||5. The system move the coordinator to the main page to see his event.
+||6. The system send invitaion for each user about the event.
+|| 7. The user is able to confirm attending by mail.
+||8. The system Update for each attend marked made.
 
 ## Other / Non-functioanl Requirements
 
