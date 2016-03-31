@@ -94,6 +94,8 @@ The rest of the document contains:
 || 6. The system creates the new profile|
 
 
+
+
 | |scenario 2 - Editing existent Profile| 
 |-----------|----------------|
 | Main Actor| Senior, Junior |
@@ -114,23 +116,24 @@ The rest of the document contains:
              
  
 
+
 | |scenario 2 -Posting Message| 
 |-----------|----------------|
 | Main Actor| Senior, Junior |
-| Goal      | Editing existent Profile |
-| Level     | System|
-| Intres    | **USER**- editing profile with the most relvant deatils. **Coordinator**- gets the most accorate and relevant details about juniur and senior. **Preparatory Program** - Hodlinng a big DB the hold relevant details.|
-|Description | When the user enter to "Ein-Prat"'s site, he choose the Sign In button, then he can editing each filled as he want. User also can delete his profile.| 
-|Triger| The user identify by maill and password, then press the "Edit Profile" button.|
+| Goal      |Posting Message on website |
+| Level     | System, Social Network|
+| Intres    | **USER**- publish Message for any reason on website. **Coordinator**- publish Message for any reason on website, keep the users updates about any subject.|
+|Description | After the user enter the website by email and password, he can post a message on the website, the message will apper in the main page of the website. Also the user will be able to share is message in social network| 
+|Triger| The user identify by maill and password, then press the "Post" button.|
 |Prerequisite| The user have existent profile.|
-|Success| The user Press the "Save" buttom and all the filled saved.|
-|Failure| The user was unable to edit his profile|
-|Success Scenario| 1. The user press the Sing In button and identify by maill and password.
-|| 2.The system verified there is such user. 
-||3. The user enter his profile.
-|| 4. The user press "Edit Profile" button. 
-||5. The user change relevant fileds and press save.
-|| 6. The system save the fileds.|
+|Success| the user gets "Posted!" showing on screen and able to see his message.|
+|Failure| The user was unable to post his message|
+|Success Scenario| 1. The user write his message.
+|| 2.The user press the "post" button. 
+||3. The system gets the message publish it on the main page.
+|| 4. The user gets "Posted!" showing on screen. 
+||5. The system move the user to the main page to see his message.
+
 
 
 
