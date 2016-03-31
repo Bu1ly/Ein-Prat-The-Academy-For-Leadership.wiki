@@ -75,18 +75,62 @@ The rest of the document contains:
 
 ## Main Formal Uses
 
-
-| |scenario 1 - Creating and Editing Profile| 
+| |scenario 1 - Creating new Profile| 
 |-----------|----------------|
 | Main Actor| Senior, Junior |
-| Goal      | Creating new profile, or editing existent one.  |
+| Goal      | Creating new profile for the website  |
 | Level     | System|
-| Intres    | User - updating relevant and creating profile
-|            | Coordinator - gets the most accorate and relevant details about juniur and senior
-|Description | When the user enter to "Ein-Prat"'s site, he can signIn then edit his profile. or SignUp and then create new profile. Also, he can choose to delete the entire profile. | 
-             |
+| Intres    | **USER**- creating profile with the most relvant deatils. Keep updating in events of the preparatory program see and posting messages. **Coordinator**- gets the most accorate and relevant details about juniur and senior.                          **Preparatory Program** - Creating a big DB the hold the needed details.  |
+|Description | When the user enter to "Ein-Prat"'s site, he choose the registartion button, then fill all the required filed, after the mail have been confirmed, the system will creates the new profile.| 
+|Triger| The user press the resgstartion button.|
+|Prerequisite| The user does not have profile yet. The user entered valid E-Mail address.|
+|Success| The user verified his mail by the authorization sent to his E-Mail address.|
+|Failure| The user did not complete his regestration process|
+|Success Scenario| 1. The user press the regestration button and enter the relevant details.
+|| 2.The user press the SignUp Buttun. 
+||3. The system check the perfection of the details.
+|| 4. The system send a verification to the user mail. 
+||5. The user verified his mail.
+|| 6. The system creates the new profile|
+
+
+| |scenario 2 - Editing existent Profile| 
+|-----------|----------------|
+| Main Actor| Senior, Junior |
+| Goal      | Editing existent Profile |
+| Level     | System|
+| Intres    | **USER**- editing profile with the most relvant deatils. **Coordinator**- gets the most accorate and relevant details about juniur and senior. **Preparatory Program** - Hodlinng a big DB the hold relevant details.|
+|Description | When the user enter to "Ein-Prat"'s site, he choose the Sign In button, then he can editing each filled as he want. User also can delete his profile.| 
+|Triger| The user identify by maill and password, then press the "Edit Profile" button.|
+|Prerequisite| The user have existent profile.|
+|Success| The user Press the "Save" buttom and all the filled saved.|
+|Failure| The user was unable to edit his profile|
+|Success Scenario| 1. The user press the Sing In button and identify by maill and password.
+|| 2.The system verified there is such user. 
+||3. The user enter his profile.
+|| 4. The user press "Edit Profile" button. 
+||5. The user change relevant fileds and press save.
+|| 6. The system save the fileds.|
+             
  
 
+| |scenario 2 -Posting Message| 
+|-----------|----------------|
+| Main Actor| Senior, Junior |
+| Goal      | Editing existent Profile |
+| Level     | System|
+| Intres    | **USER**- editing profile with the most relvant deatils. **Coordinator**- gets the most accorate and relevant details about juniur and senior. **Preparatory Program** - Hodlinng a big DB the hold relevant details.|
+|Description | When the user enter to "Ein-Prat"'s site, he choose the Sign In button, then he can editing each filled as he want. User also can delete his profile.| 
+|Triger| The user identify by maill and password, then press the "Edit Profile" button.|
+|Prerequisite| The user have existent profile.|
+|Success| The user Press the "Save" buttom and all the filled saved.|
+|Failure| The user was unable to edit his profile|
+|Success Scenario| 1. The user press the Sing In button and identify by maill and password.
+|| 2.The system verified there is such user. 
+||3. The user enter his profile.
+|| 4. The user press "Edit Profile" button. 
+||5. The user change relevant fileds and press save.
+|| 6. The system save the fileds.|
 
 
 
