@@ -39,6 +39,6 @@ We will make the version number relevant and actucal during the number of milest
 * For each bug that you want to handle- get its path from details file above- on finish- update the bug status.
 
 ### Project Documentetion
-Each main change all over the way- will update on each "save" operation.
-<br>
-files status is available on each folder. 
+* Each main change all over the way- will update on each "save" operation.
+
+* Files status is available on each folder. 
