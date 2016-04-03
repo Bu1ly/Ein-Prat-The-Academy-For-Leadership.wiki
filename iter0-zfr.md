@@ -19,9 +19,9 @@ This document defines the issues required for further development project.
 
 ## Product Documentation:
 
-[User Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/User-Manual)
+#### [User Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/User-Manual)
 <br>
-[Developer Guide]
+#### [Developer Guide](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Developer-Guide)
 
 
 ## Prototype:
