@@ -26,18 +26,17 @@ THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND 
 ### Directory Files and Folders:
 
 Link To Folder: [Main Folder](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership)
-
+<br>
 <Fix Files!!!>
 
 ### How to build a new version?
 The new version will be availiable under main-folder.
 <br>
-Well make the version number relevant and actucal during the number of milestones we will implement.
+We will make the version number relevant and actucal during the number of milestones we will implement.
 
 ### How to get the list of bugs and get task to work on bug
-Information of each Bug will update and appear on future directory "Bugs"->info under main folders tree. 
-<br>
-For each bug that you want to handle- get its path from details file above- on finish- update the bug status.
+* Information of each Bug will update and appear on future directory "Bugs"->info under main folders tree. 
+* For each bug that you want to handle- get its path from details file above- on finish- update the bug status.
 
 ### Project Documentetion
 Each main change all over the way- will update on each "save" operation.
