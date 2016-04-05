@@ -32,7 +32,7 @@ Link To Folder: [Main Folder](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-
 ### How to build a new version?
 The new version will be availiable under main-folder.
 <br>
-We will make the version number relevant and actucal during the number of milestones we will implement.
+We will make the version number relevant and actual during the number of milestones we will implement.
 
 ### How to get the list of bugs and get task to work on bug
 * Information of each Bug will update and appear on future directory "Bugs"->info under main folders tree. 
