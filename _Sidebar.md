@@ -11,5 +11,5 @@
     * [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
     * [Devloper Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Developer-Guide)
 * Iteration
-     * Iter0 - [ZFR](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/iter0-ZFR)
-     * Iter1 - [MVP](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-1---MVP) 
+     * Iteration 0 - [ZFR](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/iter0-ZFR)
+     * Iteration 1 - [MVP](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-1---MVP) 
