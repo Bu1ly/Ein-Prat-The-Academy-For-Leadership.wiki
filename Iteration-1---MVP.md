@@ -1,12 +1,28 @@
+# **Minimum Viable Product**
+
+
+
 ## Iteration Goals
+In this iteration we will create the basics and main function of the web app
+
+***
+
+* Login Page
+* Register Page
+* Building skeleton
+* Connecting to server & DB
+* Functionality of the login & register pages
 
 ## Roles
+* Ori Halyo & Netanel Amiel are the Frontend development team.
+* Gershon Graos & Danny volpov are the Backend development team.  
+* Assaf Assal API Connection.
 
 ## Issue Management
+
 
 ## Tests
 .......
 
 ## Next Iteration
 [Iteration 2]()
-
