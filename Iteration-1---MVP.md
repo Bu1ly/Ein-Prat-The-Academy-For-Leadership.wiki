@@ -25,5 +25,20 @@ In this iteration we will create the basics and main function of the web app
 
 ## Tests
 
+## Accumulated Completion Points:
+* Login page 8pt
+* Register page 10pt
+* Login page Functionality 8pt
+* Register page Functionality 10pt
+* Building Skeleton 5pt
+* Connect backend with frontend 10pt
+* Connect to Server and DB 9pt
+
+
+**Total of 60  **
+
+
+
+
 ## Next Iteration
 [Iteration 2]()
