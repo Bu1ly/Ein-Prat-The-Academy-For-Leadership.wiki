@@ -35,7 +35,7 @@ In this iteration we will create the basics and main function of the web app
 * Connect to Server and DB 9pt
 
 
-**Total of 60  **
+**Total of 60**
 
 
 
