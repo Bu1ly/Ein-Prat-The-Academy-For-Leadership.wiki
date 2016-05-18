@@ -21,9 +21,9 @@ In this iteration we will create the basics and main function of the web app
 
 ## Issue Management
 
+[MVP Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration1%20%20-%20MVP)
 
 ## Tests
-.......
 
 ## Next Iteration
 [Iteration 2]()
