@@ -12,6 +12,7 @@ In this iteration we will create the basics and main function of the web app
 * Building skeleton
 * Connecting to server & DB
 * Functionality of the login & register pages
+* Connection between Frontend and Backend. 
 
 ## Roles
 * Ori Halyo & Netanel Amiel are the Frontend development team.
