@@ -23,7 +23,7 @@ In this iteration we will create the basics and main function of the web app
 
 [MVP Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration1%20%20-%20MVP)
 
- ### Tests
+### Tests
 
 ### Accumulated Completion Points:
 
@@ -44,8 +44,9 @@ Points rate are between 1-10 scale.
 ## Iteration Result:
 
 **Registretion Form**
-![regForm](http://postimg.org/image/59l6mhbuz/)
 
+
+![regForm](http://s33.postimg.org/jg0xhpmq7/image.jpg)
 
 
 
