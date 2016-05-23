@@ -1,6 +1,9 @@
 # **Minimum Viable Product**
 
 
+## MVP - Minimum Viable Product
+In this iteration we will create the basic screens needed such as registarion form and signIn form, as well we establish the skeleton and connect between screens and thier functionality.
+
 
 ###  Iteration Goals
 In this iteration we will create the basics and main function of the web app
