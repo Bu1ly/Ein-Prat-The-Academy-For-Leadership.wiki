@@ -26,6 +26,9 @@ In this iteration we will create the basics and main function of the web app
 ## Tests
 
 ## Accumulated Completion Points:
+
+Points rate are between 1-10 scale.
+
 * Login page 8pt
 * Register page 10pt
 * Login page Functionality 8pt
