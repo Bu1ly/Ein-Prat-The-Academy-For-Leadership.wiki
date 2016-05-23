@@ -2,7 +2,7 @@
 
 
 
-## Iteration Goals
+###  Iteration Goals
 In this iteration we will create the basics and main function of the web app
 
 ***
@@ -14,18 +14,18 @@ In this iteration we will create the basics and main function of the web app
 * Functionality of the login & register pages
 * Connection between Frontend and Backend. 
 
-## Roles
+ ### Roles
 * Ori Halyo & Netanel Amiel are the Frontend development team.
 * Gershon Graos & Danny volpov are the Backend development team.  
 * Assaf Assal API Connection.
 
-## Issue Management
+### Issue Management
 
 [MVP Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration1%20%20-%20MVP)
 
-## Tests
+ ### Tests
 
-## Accumulated Completion Points:
+### Accumulated Completion Points:
 
 Points rate are between 1-10 scale.
 
@@ -39,6 +39,14 @@ Points rate are between 1-10 scale.
 
 
 **Total of 60**
+
+
+## Iteration Result:
+
+**Registretion Form**
+![regForm](http://postimg.org/image/59l6mhbuz/)
+
+
 
 
 
