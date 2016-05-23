@@ -53,6 +53,12 @@ Points rate are between 1-10 scale.
 
 
 
+**Under Construction Page & Main page
+
+![Under_con](http://s33.postimg.org/dra2hvdcf/Untitled_1.jpg)
+
+
+
 
 
 ## Next Iteration
