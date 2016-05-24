@@ -9,6 +9,11 @@
 * Manuals:
     * [User Manual](https://github.com/Bu1ly/classProject/wiki/User-Manual)
     * [Devloper Manual](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Developer-Guide)
+    * [Version Control - Client](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Version-Control---Client)   
+    * [Version Control - Server](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Version-Control---Server)  
+
+    
+
 * Iteration
      * Iteration 0 - [ZFR](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-0----ZFR)
      * Iteration 1 - [MVP](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-1---MVP) 
