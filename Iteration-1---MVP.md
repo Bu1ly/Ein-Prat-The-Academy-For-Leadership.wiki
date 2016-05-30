@@ -27,6 +27,7 @@ In this iteration we will create the basics and main function of the web app
 [MVP Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration1%20%20-%20MVP)
 
 ### Tests
+Tested by local host, manualy.
 
 ### Accumulated Completion Points:
 
@@ -56,6 +57,17 @@ Points rate are between 1-10 scale.
 **Under Construction Page & Main page
 
 ![Under_con](http://s33.postimg.org/dra2hvdcf/Untitled_1.jpg)
+
+## Iteration Conclusion
+In this iteration we mostly made the basic functionality needed.
+We created the DB, skeleton, and the login and registarion pages.
+Unfortoally we didnt finish all our tasks, didnt make the full functionality 
+of thses pages, didnt able to coneccted the pages to server.
+
+## Retro Perspective
+We should take less task for iteration 1 untill we fully study angular
+js, css. Needs to work more orgonazied.
+
 
 
 
