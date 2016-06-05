@@ -12,7 +12,7 @@ nedded fucunallty for the webApp.
 * Event Calnder Page + functionality
 * Create New Profile
 * Edit Profile
-
+* Talmod Page
 
 ## Iteration Rules
 
@@ -35,5 +35,6 @@ Points rate are between 1-10 scale.
 * Event Calnder Page 5pts
 * Create New Profile 10pts
 * Edit Profile 7pts
+* Talmod Page 5pts
 
-Total of 70
+Total of 75 pts
