@@ -5,8 +5,11 @@ we stared in iteration 1. And "Add Some Meat", mean, we will add
 nedded fucunallty for the webApp.
 
 ## Iteration Goal
-* Full Functionality of reg page
-* Full Functionality of login page
+* Full functionality of reg page
+* Full functionality of login page
+* Serch Senior page and functionality
+* Job Offers Page + functionality
+* Event Calnder Page + functionality
 
 
 ## Iteration Rules
@@ -19,5 +22,15 @@ nedded fucunallty for the webApp.
 [ASM Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%202%20%20-%20ASM)
 
 
+Points rate are between 1-10 scale.
 
+* Full functionality of reg page 10pts
+* Full functionality of login page 10pts
+* Connect Between DB and reg + login Page 10pts
+* Serch Senior page 5pts
+* Serch Seniors functionality 8pts
+* Job Offers Page 5pts
+* Event Calnder Page 5pts
+
+Total of 53
 
