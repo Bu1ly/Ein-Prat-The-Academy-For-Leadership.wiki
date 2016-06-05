@@ -10,6 +10,8 @@ nedded fucunallty for the webApp.
 * Serch Senior page and functionality
 * Job Offers Page + functionality
 * Event Calnder Page + functionality
+* Create New Profile
+* Edit Profile
 
 
 ## Iteration Rules
@@ -31,6 +33,7 @@ Points rate are between 1-10 scale.
 * Serch Seniors functionality 8pts
 * Job Offers Page 5pts
 * Event Calnder Page 5pts
+* Create New Profile 10pts
+* Edit Profile 7pts
 
-Total of 53
-
+Total of 70
