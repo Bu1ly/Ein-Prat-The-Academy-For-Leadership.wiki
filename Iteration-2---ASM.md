@@ -24,6 +24,11 @@ nedded fucunallty for the webApp.
 [ASM Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%202%20%20-%20ASM)
 
 
+## Tests
+
+Tested by local host,using local mongoDB and chrome console.
+
+
 Points rate are between 1-10 scale.
 
 * Full functionality of reg page 10pts
@@ -38,3 +43,25 @@ Points rate are between 1-10 scale.
 * Talmod Page 5pts
 
 Total of 75 pts
+
+
+# **Iteration Result:**
+
+![חיפוש בוגר](http://www.interload.co.il/upload/6233446.jpg)
+
+![לוח אירועים](http://www.interload.co.il/upload/5349037.jpg)
+
+![מסך כניסה](http://www.interload.co.il/upload/4223508.jpg)
+
+
+## Iteration Conclusion
+In this iteration we created mostly the "extra" but needed function, like editing profile,
+searching for other seniors (weach is the main function), made a calnder events and jof offers page for
+both seniors and juniors.
+
+
+## Retro Perspective
+We defently improve our work, problem cause of "special time" test for two memmbers of our team
+pluse the happy occasion of the new born babies of Netanel :dancer: 
+
+## Next Iteration:
