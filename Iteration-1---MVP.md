@@ -2,7 +2,7 @@
 
 
 ## MVP - Minimum Viable Product
-In this iteration we will create the basic screens needed such as registarion form and signIn form, as well we establish the skeleton and connect between screens and thier functionality.
+In this iteration we will create the basic screens needed such as registarion form and signIn form, as well we establish the skeleton and connect between screens and their functionality.
 
 
 ###  Iteration Goals
@@ -27,7 +27,7 @@ In this iteration we will create the basics and main function of the web app
 [MVP Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration1%20%20-%20MVP)
 
 ### Tests
-Tested by local host, manualy.
+Tested by local host,using local mongoDB and chrome console.
 
 ### Accumulated Completion Points:
 
