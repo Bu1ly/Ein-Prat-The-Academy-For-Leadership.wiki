@@ -51,7 +51,7 @@ Total of 75 pts
 
 ![לוח אירועים](http://www.interload.co.il/upload/5349037.jpg)
 
-![מסך כניסה](http://www.interload.co.il/upload/4223508.jpg)
+![מסך כניסה](http://i64.tinypic.com/aql90.jpg)
 
 
 ## Iteration Conclusion
