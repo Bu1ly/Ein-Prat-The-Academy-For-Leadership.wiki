@@ -1,17 +1,15 @@
-# **Put Some Skin**
+# **Profile Admin Fixing**
 
 
-## PSS- Put Some Skin
+## PAF- Profile Admin & Fixing
+The main goal is to create the admin pannel, editing profile of each user
+also we needs to fix bugs from last iteration.
 
 
-In this iteration we mustly make our final touchs. 
-Make the Admin pannel, Uploading to server, finishing 
-unfinish tasks with bugs.
 
 ### iteration goal:
 * Create the Adming pannel
 * Fixing Registarion problem
-* Upload to server
 * Editing the main page
 * Fixing Job Offers problem
 * fixing search senior problem
@@ -22,14 +20,13 @@ Points rate are between 1-10 scale.
 
 * Create the Adming pannel 10pts
 * Fixing Registarion problem 10pts
-* Upload to server 5ts
 *  Editing the main page 10pts
 * Fixing Job Offers problem 10pts
 * fixing search senior problem 10pts
 * Events registarion page 10pts
 * Create New Profile 10pts
 
- Total of 75 pts
+ Total of 65 pts
 
 
  ### Roles
