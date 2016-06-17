@@ -1,14 +1,5 @@
-Can find here each version and evry Update that made by the backend team on the server side.
+Person of interest can find here the server side progress according to our VCS.
 
-|   | Date| Commit |
-|---|------|-------|
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
-| 1 | 9.5.16| Created Express Skeleton |
+![logo](https://s31.postimg.org/f7zow8ejv/Server_virsion_control.jpg)
+
 
