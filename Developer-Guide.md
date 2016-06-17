@@ -1,6 +1,6 @@
 # Developer Guide - "Ein-Prat - Stay Connected"
 
-### Wants Our Code?
+### Want Our Code?
 
 The source code is available(!!) in "Ein-Prat-The-Academy-For-Leadership" Source Code directory in this repository: 
 <br>
