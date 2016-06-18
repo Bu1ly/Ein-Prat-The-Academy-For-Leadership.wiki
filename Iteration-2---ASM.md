@@ -58,15 +58,15 @@ Still problen with reg function.
 
 ### Accomplished points:
 
-Fixed Problem with login page - **Done**
-Talmod Page - **Done**
-Registartion Page functionality - **Not Done, Errors**
-Events Calnder - **Done**
-Job Offers Page - **Not Done, error in function**
-Search Seniors Page - **Done**
-Search Seniors Page functionality - **Not Done, errors"
-Edit Profile page - **Done**
-Edit Profile Functionality - **Done**
+* Fixed Problem with login page - **Done**
+* Talmod Page - **Done**
+* Registartion Page functionality - **Not Done, Errors**
+* Events Calnder - **Done**
+* Job Offers Page - **Not Done, error in function**
+* Search Seniors Page - **Done**
+* Search Seniors Page functionality - **Not Done, errors"
+* Edit Profile page - **Done**
+* Edit Profile Functionality - **Done**
 
 
 
@@ -80,6 +80,13 @@ Edit Profile Functionality - **Done**
 ![לוח אירועים](http://www.interload.co.il/upload/5349037.jpg)
 
 ![עידכון פרטים](https://s31.postimg.org/sx9ysxcpn/updateinfp.jpg)
+
+## Client feedback:
+
+ 1. Love the design of the login.
+ 2. Ask to change the joboffer page.
+ 3. We have asking him for the server details to upload our work
+
 
 ### Start iteration meeting
 * Planned points for this iteration.
