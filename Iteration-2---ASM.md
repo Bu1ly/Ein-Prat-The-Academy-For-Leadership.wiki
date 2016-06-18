@@ -4,21 +4,43 @@ In this iteration we will be finish the functionality of all the pages
 we stared in iteration 1. And "Add Some Meat", mean, we will add 
 nedded fucunallty for the webApp.
 
-## Iteration Goal
-* Full functionality of reg page
-* Full functionality of login page
-* Serch Senior page and functionality
-* Job Offers Page + functionality
-* Event Calnder Page + functionality
-* Create New Profile
-* Edit Profile
-* Talmod Page
+## Iteration Goals
 
-## Iteration Rules
+|   | Goal| Details|points*|
+|---|------|----------|------------|
+| 1 |Full functionality of login page |fixing Problem with the page functionality  |10| 
+| 2 |Regsiter Page|fixing Problem with the page functionality |10 |
+| 3 | Search Seinor Page  |Seraching in DB for Seniors of the preparatory program |5 |
+| 4 | Serch Seniors functionality   | creating the page functionality that requierd by the server |10|
+| 5 | Job Offer Page | contain table with job offers according to city, job etc  |5| 
+|6  | Event Calnder Page | Page with calnder showing upcoming events of the preparatory program   |5|
+|7|  Edit Profile page | User will be able to edit is profile after register to page, as showing to user| 7|
+|8|  Edit Profile Functionality| creating the page functionality that requierd by the server | 7|
+|9| Talmod page | Page contain Gmare's page with option to commit this page | 5|
 
-* Ori Halyo & Netanel Amiel are the Frontend development team.
-* Gershon Graos & Danny volpov are the Backend development team.
-* Assaf Assal API Connection.
+
+*Points rate are between 1-10 scale.
+Total of 64pts
+
+### Iteration Roles
+* **ori halyo**
+  * FrontEnd team
+  * Documentation
+
+* **Netanel Amiel**
+  * FrontEnd team
+  * Content man with Yoval Goldshtien - client side 
+
+* **Danny Volpov**
+   * Scrum Master
+   * BackEnd Team
+
+*  **Gershon Graos**
+   * BackEnd Team
+
+*   **Assaf Assal**
+     * BackEnd Team
+     * Content man with Ziv Moarly
 
 ## Issue Management
 [ASM Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%202%20%20-%20ASM)
@@ -27,25 +49,27 @@ nedded fucunallty for the webApp.
 ## Tests
 
 Tested by local host,using local mongoDB and chrome console.
-
-
-Points rate are between 1-10 scale.
-
-* Full functionality of reg page 10pts
-* Full functionality of login page 10pts
-* Connect Between DB and reg + login Page 10pts
-* Serch Senior page 5pts
-* Serch Seniors functionality 8pts
-* Job Offers Page 5pts
-* Event Calnder Page 5pts
-* Create New Profile 10pts
-* Edit Profile 7pts
-* Talmod Page 5pts
-
-Total of 75 pts
+Still problen with reg function.
 
 
 # **Iteration Result:**
+
+
+### Accomplished points:
+
+Fixed Problem with login page - **Done**
+Talmod Page - **Done**
+Registartion Page functionality - **Not Done, Errors**
+Events Calnder - **Done**
+Job Offers Page - **Not Done, error in function**
+Search Seniors Page - **Done**
+Search Seniors Page functionality - **Not Done, errors"
+Edit Profile page - **Done**
+Edit Profile Functionality - **Done**
+
+
+
+
 ![מסך כניסה](https://s31.postimg.org/ll4246t17/loginreg.jpg)
 
 ![mlab](https://s31.postimg.org/ty1kre4qz/mlab.jpg)
@@ -69,6 +93,8 @@ Total of 75 pts
 ## Iteration Conclusions
 * We manage to handle most of the tasks we defined.
 * Team meetings were good for bug finding and conclusions for upcoming work.
+* Still need time spare for bugs
+* Works improved
 
 
 ## Retro Perspective
