@@ -20,6 +20,7 @@ nedded fucunallty for the webApp.
 
 
 *Points rate are between 1-10 scale.
+
 Total of 64pts
 
 ### Iteration Roles
@@ -80,7 +81,6 @@ Edit Profile Functionality - **Done**
 
 ![עידכון פרטים](https://s31.postimg.org/sx9ysxcpn/updateinfp.jpg)
 
-## Team meetings
 ### Start iteration meeting
 * Planned points for this iteration.
 * Build and design the wiki iteration structure.
@@ -100,6 +100,7 @@ Edit Profile Functionality - **Done**
 ## Retro Perspective
 We defently improved our work, we had problems cause our server side had to study for tests,
 plus, the happy occasion of the new born babies of Netanel :dancer: 
+we should take less points in this iteration and leave more spare time for bugs fixed
 
 ## Next Iteration:
 
