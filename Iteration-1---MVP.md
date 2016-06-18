@@ -6,21 +6,44 @@ In this iteration we will create the basic screens needed such as registarion fo
 
 
 ###  Iteration Goals
-In this iteration we will create the basics and main function of the web app
+In this iteration we will create the basics and main and first functions that needed 
+the most for the web app.
 
 ***
 
-* Login Page
-* Register Page
-* Building skeleton
-* Connecting to server & DB
-* Functionality of the login & register pages
-* Connection between Frontend and Backend. 
+|   | Goal| Details|points*|
+|---|------|----------|------------|
+| 1 | Login Page| Create to login page of the web, using userName and password|8| 
+| 2 |Regsiter Page|Create the registar page with minimun details requierd |10 |
+| 3 | Login Page Functionality  |creating the login page functionality that requierd by the server|8 |
+| 4 | Register Page Functionality   | creating the regsiter page functionality that requierd by the server |10|
+| 5 | Building Skeleton |creating the skeleton of DB as learned using mongoDB|5| 
+|6  | Connect the Server and DB to Frontend| connect between the backend team work to the frontend team work|10|
 
- ### Roles
-* Ori Halyo & Netanel Amiel are the Frontend development team.
-* Gershon Graos & Danny volpov are the Backend development team.  
-* Assaf Assal API Connection.
+
+ Total of 60pts
+*Points rate are between 1-10 scale.
+
+
+### Roles
+* **ori halyo**
+  * FrontEnd team
+  * Documentation
+
+* **Netanel Amiel**
+  * FrontEnd team
+  * Content man with Yoval Goldshtien - client side 
+
+* **Danny Volpov**
+   * Scrum Master
+   * BackEnd Team
+
+*  **Gershon Graos**
+   * BackEnd Team
+
+*   **Assaf Assal**
+     * BackEnd Team
+     * Content man with Ziv Moarly
 
 ### Issue Management
 
@@ -29,20 +52,15 @@ In this iteration we will create the basics and main function of the web app
 ### Tests
 Tested by local host,using local mongoDB and chrome console.
 
-### Accumulated Completion Points:
+### Accomplished points:
 
-Points rate are between 1-10 scale.
+Regsiter Page - **Done**
+Login Page Functionality - **Not Done, Errors in function**
+Login Page - **Not Done, requierd diffrent css by client**
+Building Skeleton - **Done**
+Regsiter Page Functionality - **Not Done, error in function**
+Connect the Server and DB to Frontend - **Done, as much as possible**
 
-* Login page 8pt
-* Register page 10pt
-* Login page Functionality 8pt
-* Register page Functionality 10pt
-* Building Skeleton 5pt
-* Connect backend with frontend 10pt
-* Connect to Server and DB 9pt
-
-
-**Total of 60**
 
 
 ## Iteration Result:
@@ -67,9 +85,7 @@ of thses pages, didnt able to coneccted the pages to server.
 ## Retro Perspective
 We should take less task for iteration 1 untill we fully study angular
 js, css. Needs to work more orgonazied.
-
-
-
+Plan ahead and leave moew time for bugs repairs.
 
 
 
