@@ -21,7 +21,7 @@ the most for the web app.
 |6  | Connect the Server and DB to Frontend| connect between the backend team work to the frontend team work|10|
 
 
- Total of 60pts
+Total of 51pts
 *Points rate are between 1-10 scale.
 
 
