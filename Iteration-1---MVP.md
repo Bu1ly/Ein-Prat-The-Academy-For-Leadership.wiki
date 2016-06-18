@@ -76,6 +76,13 @@ Connect the Server and DB to Frontend - **Done, as much as possible**
 
 ![Under_con](http://s33.postimg.org/dra2hvdcf/Untitled_1.jpg)
 
+
+## Client feedback:
+1. Love the design very much.
+2. Ask to change the css of the login page.
+
+
+
 ## Iteration Conclusion
 In this iteration we mostly made the basic functionality needed.
 We created the DB, skeleton, and the login and registarion pages.
