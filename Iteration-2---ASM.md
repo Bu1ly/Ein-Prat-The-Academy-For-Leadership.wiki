@@ -56,16 +56,24 @@ Total of 75 pts
 
 ![עידכון פרטים](https://s31.postimg.org/sx9ysxcpn/updateinfp.jpg)
 
+## Team meetings
+### Start iteration meeting
+* Planned points for this iteration.
+* Build and design the wiki iteration structure.
+
+### End iteration meeting
+* View and discuss iteration results.
+* Testing and find bugs acoording to the proggress we made.
 
 
-## Iteration Conclusion
-In this iteration we created mostly the "extra" but needed function, like editing profile,
-searching for other seniors (weach is the main function), made a calnder events and jof offers page for
-both seniors and juniors.
+## Iteration Conclusions
+* We manage to handle most of the tasks we defined.
+* Team meetings were good for bug finding and conclusions for upcoming work.
 
 
 ## Retro Perspective
-We defently improve our work, problem cause of "special time" test for two memmbers of our team
-pluse the happy occasion of the new born babies of Netanel :dancer: 
+We defently improved our work, we had problems cause our server side had to study for tests,
+plus, the happy occasion of the new born babies of Netanel :dancer: 
 
 ## Next Iteration:
+
