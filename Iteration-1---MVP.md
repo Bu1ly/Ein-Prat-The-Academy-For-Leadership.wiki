@@ -54,12 +54,12 @@ Tested by local host,using local mongoDB and chrome console.
 
 ### Accomplished points:
 
-Regsiter Page - **Done**
-Login Page Functionality - **Not Done, Errors in function**
-Login Page - **Not Done, requierd diffrent css by client**
-Building Skeleton - **Done**
-Regsiter Page Functionality - **Not Done, error in function**
-Connect the Server and DB to Frontend - **Done, as much as possible**
+* Regsiter Page - **Done**
+* Login Page Functionality - **Not Done, Errors in function**
+* Login Page - **Not Done, requierd diffrent css by client**
+* Building Skeleton - **Done**
+* Regsiter Page Functionality - **Not Done, error in function**
+* Connect the Server and DB to Frontend - **Done, as much as possible**
 
 
 
