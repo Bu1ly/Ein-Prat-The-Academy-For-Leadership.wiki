@@ -36,7 +36,7 @@ Total of 25pts
    * BackEnd Team
 
 *   **Assaf Assal**
-     * BackEnd Team
+     * API Guy
      * Content man with Ziv Moarly
 
 ### Issue Management
