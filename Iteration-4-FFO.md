@@ -1,4 +1,4 @@
-# **Final Function, Facebook sync, Optimization**
+# **Final functionalitis, Facebook sync, Optimization**
 
 In the last we'll be finish last touches of functions, css, optimization for smartphone
 also create a discount pages.
