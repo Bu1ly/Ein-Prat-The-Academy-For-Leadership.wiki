@@ -97,4 +97,4 @@ Plan ahead and leave moew time for bugs repairs.
 
 
 ## Next Iteration
-[Iteration 2]()
+[Iteration 2](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/wiki/Iteration-2---ASM)
