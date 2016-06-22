@@ -50,7 +50,7 @@ Test by local host manual
 
 ### Accomplished points:
 * Discount page - **Not Done, wast given by client**
-*Optimazation for smartphone - **Done, was define by angular**
+* Optimazation for smartphone - **Done, was define by angular**
 * Facebook Sync - **Not Done, server details wasnt given client**
 * Search Seniors - **Done**
 
