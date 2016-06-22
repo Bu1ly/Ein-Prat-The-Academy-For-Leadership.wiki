@@ -43,10 +43,28 @@ Total of 25pts
 [FFO Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%204%20FFO)
 
 
-## Iteration Result
+## **Iteration Result:**
+
+### Tets:
+Test by local host manual
+
+### Accomplished points:
+* Discount page - **Not Done, wast given by client**
+*Optimazation for smartphone - **Done, was define by angular**
+* Facebook Sync - **Not Done, server details wasnt given client**
+* Search Seniors - **Done**
+
+## Screen Shots:
+![](http://www.interload.co.il/upload/7924134.jpg)
+
+
+![](http://www.interload.co.il/upload/2483244.jpg)
+
+
+## [Final client meeting](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Docs/%D7%A4%D7%92%D7%99%D7%A9%D7%AA%20%D7%A1%D7%99%D7%9B%D7%95%D7%9D.pdf)
 
 ##[Presentation!](https://www.youtube.com/watch?v=7KenZwMk4zw)
-# **[Projce Summary](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Docs/Project%20Summary.pdf)**
+# **[Project Summary](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Docs/Project%20Summary.pdf)**
 
 
 
