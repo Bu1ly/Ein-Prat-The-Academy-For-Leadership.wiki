@@ -38,7 +38,41 @@ Total of 39pts
      * BackEnd Team
      * Content man with Ziv Moarly
 
+# **Iteration Result:**
 
+## Tets:
+Test by local host manual
+
+## Accomplished points:
+* manger panel - **Done**
+* changing jobOffer page css - **Done, accepted by client**
+* Editing home page - **Done**
+* Search Seniors - **Done**
+
+## Screen Shots:
+![](http://www.interload.co.il/upload/7049393.jpg)
+
+
+![](http://www.interload.co.il/upload/3930304.jpg)
+
+
+![](http://www.interload.co.il/upload/9186884.jpg)
+
+## Client Feedback:
+1. Loves the new design of add new job form.
+2. Calnder good enough
+3. Still didnt have the server details
+
+
+## Iteration Conclusions
+First time wemanage to handle all of the tasks we defined.
+enough time for bugs have, good job everyone.
+
+
+## Retro Perspective
+This time we define right points and time for this iteration, 
+our work impvorved by far then begining.
+Basiclly we done (not perfect but still), clinet satisfy.
 
 
 ## Next Iteration
