@@ -42,6 +42,17 @@ Total of 25pts
 ### Issue Management
 [FFO Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%204%20FFO)
 
+## Team Meetings
+
+### Start-Iteration Meeting
+* Planned points for this iteration.
+* Split last tasks between team members.
+* Build the wiki iteration structure.
+
+###End-Iteration Meeting
+* Testing the iteration result and open issues on bugs.
+* Fix the bugs that we found.
+* Re-write the iteration result wiki.
 
 ## **Iteration Result:**
 
