@@ -51,7 +51,7 @@ Total of 39pts
 
 ###End-Iteration Meeting
 * Testing the iteration result and open issues on bugs.
-* Fixed the bugs that we found.
+* Fix the bugs that we found.
 * Re-write the iteration result wiki.
 
 # **Iteration Result:**
@@ -63,8 +63,7 @@ Total of 39pts
 * Search Seniors - **Done**
 
 ## Tests:
-Tested all by local host with google DB.
-
+Tested all locally.
 
 
 ## Screen Shots:
