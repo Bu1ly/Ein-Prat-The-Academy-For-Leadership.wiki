@@ -45,13 +45,13 @@ Total of 25pts
 
 ## **Iteration Result:**
 
-### Tets:
-Test by local host manual
+### Tests:
+Test by local host manually with google DB.
 
 ### Accomplished points:
-* Discount page - **Not Done, wast given by client**
-* Optimazation for smartphone - **Done, was define by angular**
-* Facebook Sync - **Not Done, server details wasnt given client**
+* Discount page - **Not Done, wasnt given by client**
+* Optimazation for smartphone - **Done, was defined by angular**
+* Facebook Sync - **Not Done, server details wasnt given by client**
 * Search Seniors - **Done**
 
 ## Screen Shots:
