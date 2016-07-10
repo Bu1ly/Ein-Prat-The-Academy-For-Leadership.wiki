@@ -1,17 +1,17 @@
 # **Home page, Manger panel, Bugs**
-In this iteration we need to fixing remaining bugs,
-Creating the mange panel wich be able to show how many registarion people are,
-editing and deleting users, editin and deleting jobs offers, showing upcoming events.
+In this iteration we need to fix remaining bugs,
+Creating the manage panel which will be able to show how many registered people are,
+editing and deleting users, editing and deleting jobs offers, showing upcoming events.
 
 
 ## Iteration Goals
 
 |   | Goal| Details|points*|
 |---|------|----------|------------|
-| 1 |manger panel |page authorization by user name and password, will only granted for crew members, will be able to edit, delte users/jobs and watch statistic|15| 
-| 2 |changing jobOffer page css |as requsted by client |7|
+| 1 |manger panel |page authorization by user name and password, will only granted for crew members, will be able to edit, delete users/jobs and watch statistic|15| 
+| 2 |changing job Offer page CSS |as requested by client |7|
 | 3 | Editing home page  |Showing Talmud page as well as message  by users |7 |
-| 4 | Serch Seniors functionality   | fixing Problem with the page functionality |10|
+| 4 | Search Seniors functionality   | fixing Problem with the page functionality |10|
 
 
 *Points rate are between 1-10 scale.
@@ -24,34 +24,48 @@ Total of 39pts
 
 ### Iteration Roles
 * **ori halyo**
-  * FrontEnd team
+  * Front End team
   * Documentation
 
 * **Netanel Amiel**
-  * FrontEnd team
+  * Front End team
   * Content man with Yoval Goldshtien - client side 
 
 * **Danny Volpov**
    * Scrum Master
-   * BackEnd Team
+   * Back End Team
 
 *  **Gershon Graos**
-   * BackEnd Team
+   * Back End Team
 
 *   **Assaf Assal**
-     * BackEnd Team
+     * Back End Team
      * Content man with Ziv Moarly
+
+## Team Meetings
+
+### Start-Iteration Meeting
+* Planned points for this iteration.
+* Split last tasks between team members.
+* Build the wiki iteration structure.
+
+###End-Iteration Meeting
+* Testing the iteration result and open issues on bugs.
+* Fixed the bugs that we found.
+* Re-write the iteration result wiki.
 
 # **Iteration Result:**
 
-## Tets:
-Test by local host manual
-
 ## Accomplished points:
 * manger panel - **Done**
-* changing jobOffer page css - **Done, accepted by client**
+* changing job Offer page CSS - **Done, accepted by client**
 * Editing home page - **Done**
 * Search Seniors - **Done**
+
+## Tests:
+Tested all by local host with google DB.
+
+
 
 ## Screen Shots:
 ![](http://www.interload.co.il/upload/7049393.jpg)
@@ -64,19 +78,19 @@ Test by local host manual
 
 ## Client Feedback:
 1. Loves the new design of add new job form.
-2. Calnder good enough
-3. Still didnt have the server details
+2. Calender is good, have all the functionality needed.
+3. Still didnt have the server details.
 
 
 ## Iteration Conclusions
-First time wemanage to handle all of the tasks we defined.
-enough time for bugs have, good job everyone.
+First time we manage to handle all of the tasks we defined.
+We had enough time for bugs , good job everyone.
 
 
 ## Retro Perspective
 This time we define right points and time for this iteration, 
-our work impvorved by far then begining.
-Basiclly we done (not perfect but still), clinet satisfy.
+our work improved by far then at beginning.
+Basically we done (not perfect but still), client is satisfied.
 
 
 ## Next Iteration
