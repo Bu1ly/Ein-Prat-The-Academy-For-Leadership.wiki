@@ -18,6 +18,10 @@ editing and deleting users, editin and deleting jobs offers, showing upcoming ev
 
 Total of 39pts
 
+### Issue Management
+
+[HMB Issues](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/milestones/Iteration%203-%20HMB)
+
 ### Iteration Roles
 * **ori halyo**
   * FrontEnd team
