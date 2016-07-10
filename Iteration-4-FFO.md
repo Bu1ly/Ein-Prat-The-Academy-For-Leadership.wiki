@@ -72,6 +72,13 @@ Test by local host manually with google DB.
 ![](http://www.interload.co.il/upload/2483244.jpg)
 
 
+## Iteration Conclusions
+We manage to handle all of the tasks we defined, the problem was the client couldnt give us the info we needed to finish it 100%.
+We are getting better in a group work in every day that passes.
+
+
+
+
 ## [Final client meeting](https://github.com/Bu1ly/Ein-Prat-The-Academy-For-Leadership/blob/master/Docs/%D7%A4%D7%92%D7%99%D7%A9%D7%AA%20%D7%A1%D7%99%D7%9B%D7%95%D7%9D.pdf)
 
 ##[Presentation!](https://www.youtube.com/watch?v=7KenZwMk4zw)
